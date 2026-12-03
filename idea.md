@@ -7,7 +7,6 @@
 ### ↓↓↓↓↓↓外部向けオープンサイトの機能↓↓↓↓↓↓
 
 - 芳藍祭について
-- テーマ紹介
 - <shikokou-u.ac.jp>への接続ページ
 - LitLinkのような作用(各SNSや各部門のメアドへの連携)
 - 芳藍祭アンケート
@@ -26,10 +25,8 @@
 - タイムテーブル
 - 協賛企業紹介ページ雨天時の開催情報
 - 落とし物情報(リアルタイムで更新されるようにする)
-- 芳藍祭運営委員会の紹介ページ
-    - 各部門の紹介
-    - 募集ページ
-    - 写真ページ（ギャラリー）
+- 飲食スペースやゴミ箱の場所、喫煙所の位置を示したマップ
+- 模擬店の完売を更新できる
 
 ---
 
@@ -67,3 +64,13 @@
   ![診断機能イメージ](./images/idea-img3.png)
 
 ## 必要なページ
+- メインページ (`houransai.com`)
+- 学祭マップ (`houransai.com/map`)
+- タイムテーブル (`houransai.com/timetable`)
+- 催し一覧(検索機能つき) (`houransai.com/event`)
+- お知らせ (`houransai.com/news/◯◯◯◯`)
+- 電子パンフレット (`houransai.com/pamphlet`)
+- 本部企画 (`houransai.com/project`)
+- 協賛企業ページ (`houransai.com/cooperation`)
+- 運営委員ページ (`houransai.com/staff`)
+
